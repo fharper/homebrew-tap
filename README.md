@@ -7,3 +7,7 @@
 ```sh
 brew install fharper/tap/<app>
 ```
+
+## Apps
+
+- [Rain](https://github.com/fharper/rain): menu bar app that plays rainforest sounds
