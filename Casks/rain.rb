@@ -19,7 +19,11 @@ cask "rain" do
 
   uninstall quit: "dev.fred.rain"
 
-  zap trash: "~/Library/Containers/dev.fred.rain"
+  zap trash: [
+    "~/Library/Application Scripts/dev.fred.rain",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.fred.rain.sfl*",
+    "~/Library/Containers/dev.fred.rain",
+  ]
 
   caveats <<~EOS
     Rain is not notarized, so macOS blocks its first launch.
