@@ -9,6 +9,7 @@ cask "rain" do
 
   livecheck do
     url :url
+    regex(/^v?(.+)$/i)
     strategy :github_latest
   end
 
