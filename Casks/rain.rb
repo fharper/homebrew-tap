@@ -4,7 +4,7 @@ cask "rain" do
 
   url "https://github.com/fharper/rain/releases/download/v#{version}/rain.app.zip"
   name "Rain"
-  desc "Menu bar app that plays rainforest sounds"
+  desc "Menubar app that plays rainforest sounds"
   homepage "https://github.com/fharper/rain"
 
   livecheck do
