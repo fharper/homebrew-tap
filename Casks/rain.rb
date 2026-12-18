@@ -1,8 +1,8 @@
 cask "rain" do
-  version "1.0b2"
-  sha256 "b900c8f5b8cfadd2c2ad8635623a2f60e5a383ab241aca111b26da6ab0309dfc"
+  version "1.1.0"
+  sha256 "6d11b509a00b66052c32ab6ad7c21a860bab1c811d2f56699d7a58b98b13aab5"
 
-  url "https://github.com/fharper/rain/releases/download/v#{version}/rain.app.zip"
+  url "https://github.com/fharper/rain/releases/download/#{version}/rain.app.zip"
   name "Rain"
   desc "Menubar app that plays rainforest sounds"
   homepage "https://github.com/fharper/rain"
