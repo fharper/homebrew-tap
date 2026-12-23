@@ -2,15 +2,7 @@
 name: Check Homebrew
 on:
   push:
-    paths:
-      - 'Casks/**'
-      - 'Formula/**'
-      - '.github/workflows/check-homebrew.yml'
   pull_request:
-    paths:
-      - 'Casks/**'
-      - 'Formula/**'
-      - '.github/workflows/check-homebrew.yml'
   workflow_dispatch:
 
 permissions:
