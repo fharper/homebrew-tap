@@ -15,3 +15,4 @@ brew install fharper/tap/<app>
 - [QR to Clipboard](https://github.com/fharper/qr-to-clipboard): one-shot app that copies the QR codes on screen to the clipboard
 - [Rain](https://github.com/fharper/rain): menubar app that plays rainforest sounds
 - [The Switcheroo](https://github.com/fharper/the-switcheroo): OBS Studio dock with one button per recording mode
+- [toasty](https://github.com/fharper/toasty): command-line tool that sets your Mysa thermostats from the terminal
