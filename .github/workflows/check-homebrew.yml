@@ -31,3 +31,12 @@ jobs:
           [ -d "$TAP_PATH/Casks" ] || exit 0
           casks=$(find "$TAP_PATH/Casks" -name '*.rb' -exec basename {} .rb \; | sort | paste -sd, -)
           brew test-bot --only-casks --testing-casks="$casks"
+
+      # Fetch, audit, install and test every formula, so a wrong URL, sha256 or test fails here
+      - name: Install every formula
+        env:
+          TAP_PATH: ${{ steps.setup-homebrew.outputs.repository-path }}
+        run: |
+          [ -d "$TAP_PATH/Formula" ] || exit 0
+          formulae=$(find "$TAP_PATH/Formula" -name '*.rb' -exec basename {} .rb \; | sort | paste -sd, -)
+          brew test-bot --only-formulae --testing-formulae="$formulae"
