@@ -1,8 +1,8 @@
 class Toasty < Formula
   desc "Set your Mysa thermostats from the terminal"
   homepage "https://github.com/fharper/toasty"
-  url "https://github.com/fharper/toasty/archive/refs/tags/1.0.0.tar.gz"
-  sha256 "53b64f669150d68dbd00e878fab85fe588922037c7a077046f3dd131c1eb1fe4"
+  url "https://github.com/fharper/toasty/archive/refs/tags/1.0.1.tar.gz"
+  sha256 "6265b34c61097e19c904f5a590e3dcaba8bf4ce5a8b74c61c945eae3c20ea8d5"
   license "Unlicense"
 
   depends_on :macos
