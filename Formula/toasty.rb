@@ -14,6 +14,6 @@ class Toasty < Formula
   end
 
   test do
-    assert_match "Usage:", shell_output("#{bin}/toasty help 2>&1", 1)
+    assert_match "Usage:", shell_output("#{bin}/toasty nope 2>&1", 1)
   end
 end
